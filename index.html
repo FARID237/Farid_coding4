@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Farid SOC System v4.1.0</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- SPLASH SCREEN -->
+<div id="splash">
+    <h1>🔐 INITIALIZING SYSTEM</h1>
+    <p>Loading Cyber Security Operations Center...</p>
+    <p class="fade">Developed by MUHAMMAD FARID BIN MUHAMMAD GHAZALI</p>
+</div>
+
+<!-- LOGIN -->
+<div id="loginScreen">
+    <h2>SYSTEM ACCESS</h2>
+    <input type="text" id="user" placeholder="Username">
+    <input type="password" id="pass" placeholder="Password">
+    <button onclick="login()">ENTER SYSTEM</button>
+    <p id="loginMsg"></p>
+</div>
+
+<!-- MAIN DASHBOARD -->
+<div id="dashboard">
+
+<header>
+    <h1>🛡️ CYBER SOC SYSTEM</h1>
+    <p>Version 4.1.0 | AI Security Simulation Platform</p>
+    <p class="dev">Built by MUHAMMAD FARID BIN MUHAMMAD GHAZALI</p>
+</header>
+
+<div class="grid">
+
+    <div class="card">
+        <h2>👤 User Identity</h2>
+        <p id="userInfo"></p>
+    </div>
+
+    <div class="card">
+        <h2>🔐 Password AI</h2>
+        <input type="text" id="passwordInput">
+        <button onclick="analyzePassword()">Analyze</button>
+        <p id="passwordResult"></p>
+    </div>
+
+    <div class="card">
+        <h2>🚨 Threat Engine</h2>
+        <button onclick="runThreat()">Scan</button>
+        <p id="threatResult"></p>
+    </div>
+
+    <div class="card">
+        <h2>⚠️ Risk Analyzer</h2>
+        <button onclick="risk()">Check</button>
+        <p id="riskResult"></p>
+    </div>
+
+    <div class="card">
+        <h2>📊 Live Graph</h2>
+        <canvas id="graph"></canvas>
+    </div>
+
+    <div class="card full">
+        <h2>📡 System Logs</h2>
+        <div id="logBox"></div>
+    </div>
+
+</div>
+
+<footer>
+    <p>© 2026 Farid SOC System v4.1.0 | All rights reserved</p>
+</footer>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
